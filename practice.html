@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice & Quiz | Artify</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+<header class="site-header">
+    <a class="brand" href="index.html">
+        <span class="brand-mark">✦</span> artify<span>.</span>
+    </a>
+    <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="styles.html">Styles</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="active" href="practice.html">Practice</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+</header>
+<main>
+    <section class="page-hero">
+        <p class="eyebrow">A PRACTICE OF YOUR OWN</p>
+        <h1>Progress over<br><em>perfection.</em></h1>
+        <p class="lead">Show up, make marks, and celebrate small wins. Use this page to keep track of your creative journey.</p>
+    </section>
+    <section class="section practice-layout">
+        <div class="practice-panel">
+            <p class="eyebrow">YOUR SKETCHBOOK CHECKLIST</p>
+            <h2>Small steps add up.</h2>
+            <p>Check off the activities you've completed. Your progress is saved in this browser.</p>
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p id="progressText" class="progress-text">0 of 6 completed</p>
+            <div class="checklist" id="checklist">
+                <label>
+                    <input type="checkbox" data-task="0">
+                    <span>Draw 10 different kinds of lines</span>
+                </label>
+                <label>
+                    <input type="checkbox" data-task="1">
+                    <span>Sketch 3 basic geometric forms</span>
+                </label>
+                <label>
+                    <input type="checkbox" data-task="2">
+                    <span>Practice a light-to-dark gradient</span>
+                </label>
+                <label>
+                    <input type="checkbox" data-task="3">
+                    <span>Try a texture with hatching</span>
+                </label>
+                <label>
+                    <input type="checkbox" data-task="4">
+                    <span>Mix 5 new color combinations</span>
+                </label>
+                <label >
+                    <input type="checkbox" data-task="5">
+                    <span>Create a small finished artwork</span >
+                </label >
+            </div >
+            <button class("btn btn-outline") id("resetProgress")>Reset checklist</button >
+        </div >
+        <div class("quiz-panel")>
+            <p class("eyebrow")>QUICK ART QUIZ</p >
+            <h2 >Test your art basics.</h2 >
+            <div id("quiz")>
+                <p class("quiz-question") id("quizQuestion")>Which pencil grade is generally softer and darker?</p >
+                <div class("quiz-options") id("quizOptions")>
+                    <button data-answer("A")>H</button >
+                    <button data-answer("B")>HB</button >
+                    <button data-answer("C")>B</button >
+                    <button data-answer("D")>2H</button >
+                </div >
+                <p id("quizFeedback") aria-live("polite")></p >
+                <button class("btn btn-dark") id("nextQuestion")>Next question →</button >
+            </div >
+            <div class("quiz-score") id("quizScore") hidden></div >
+        </div >
+    </section >
+<section class="section contact-section"><div>
+    <p class="eyebrow">SHARE YOUR ART JOURNEY</p>
+    <h2>Tell us what you're<br><em>working on.</em></h2>
+    <p>Use this demo form to jot down your practice goals. Form validation is built in.</p></div>
+    <form class="art-form" id="artForm" novalidate><label for="studentName">Your name</label>
+        <input id="studentName" name="studentName" type="text" placeholder="e.g. Alex" required minlength="2">
+        <small class="error" id="nameError"></small>
+        <label for="studentEmail">Email address</label><input id="studentEmail" name="studentEmail" type="email" placeholder="you@example.com" required>
+        <small class="error" id="emailError"></small><label for="goal">Your next art goal</label>
+        <textarea id="goal" name="goal" rows="4" placeholder="I want to practice..." required minlength="10"></textarea>
+        <small class="error" id="goalError"></small>
+        <button class="btn btn-dark" type="submit">Save my goal ↗</button>
+        <p id="formMessage" aria-live="polite"></p></form></section></main>
+        <footer class="footer"><a class="brand" href="index.html">✦ artify<span>.</span></a><p>Made for curious minds & creative hands.</p>
+        <span>Web Technology Lab · Project 57</span></footer></body></html>

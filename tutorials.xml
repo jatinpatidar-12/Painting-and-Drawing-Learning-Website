@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<learningPath title="Artify Beginner Drawing Path">
+  <course id="drawing-basics" level="beginner">
+    <lesson number="1" duration="10">
+      <title>Lines and Mark-making</title>
+      <description>Explore line weight, confident strokes and simple marks.</description>
+      <exercise>Fill a page with ten different kinds of lines.</exercise>
+    </lesson>
+    <lesson number="2" duration="15">
+      <title>Shapes and Forms</title>
+      <description>Turn circles, squares and triangles into three-dimensional forms.</description>
+      <exercise>Draw a sphere, cube and cylinder.</exercise>
+    </lesson>
+    <lesson number="3" duration="20">
+      <title>Light and Shading</title>
+      <description>Understand light sources, shadow shapes, highlights and gradients.</description>
+      <exercise>Shade a sphere from light to dark.</exercise>
+    </lesson>
+    <lesson number="4" duration="15">
+      <title>Texture Studies</title>
+      <description>Use hatching, stippling and scribbles to suggest surface texture.</description>
+      <exercise>Make swatches for wood, fur and stone.</exercise>
+    </lesson>
+    <lesson number="5" duration="20">
+      <title>Perspective Basics</title>
+      <description>Use a horizon and vanishing point to create dimensional scenes.</description>
+      <exercise>Sketch a simple street in one-point perspective.</exercise>
+    </lesson>
+    <lesson number="6" duration="25">
+      <title>Drawing from Observation</title>
+      <description>Sketch a still life using basic forms and careful observation.</description>
+      <exercise>Draw three objects arranged on your desk.</exercise>
+    </lesson>
+  </course>
+</learningPath>
